@@ -1,14 +1,5 @@
 {
   "$schema": "https://opencode.ai/config.json",
-  "plugins": [
-    "@alvarolorentedev/opencode-flowgraph",
-    {
-      "package": "@alvarolorentedev/opencode-taskfeed",
-      "options": {
-        "globalConcurrency": 1
-      }
-    }
-  ],
   "commands": {
     "release": {
       "template": "Increase the package version, run bun run check and bun run build:gui, commit, create and push the v<version> tag, and follow the release workflow until completion. If it fails, fix forward with a new version; never move or delete a tag.",
